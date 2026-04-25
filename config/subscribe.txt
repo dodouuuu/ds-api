@@ -3,7 +3,10 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 
+https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u
+https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u
 
 
 
